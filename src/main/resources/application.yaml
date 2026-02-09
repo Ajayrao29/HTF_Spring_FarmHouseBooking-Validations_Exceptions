@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: booking
+  datasource:
+      url: jdbc:mysql://localhost:3306/farmhouse_db
+      username: root
+      password: root
+      driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+      hibernate:
+        ddl-auto: update
+      show-sql: true
+      properties:
+        hibernate:
+          dialect: org.hibernate.dialect.MySQLDialect
+          format_sql: true
+
+  web:
+      resources:
+        add-mappings: false
+
+  server:
+    port: 8080
+
+  logging:
+    level:
+      org.springframework.web: DEBUG
+      com.farmhouse.booking: DEBUG
